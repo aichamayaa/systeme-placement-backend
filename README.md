@@ -22,3 +22,13 @@ Pour appliquer les migrations depuis un terminal :
 
 ```bash
 dotnet ef database update --project SystemePlacement.Web
+
+### Comptes de démonstration / Demo accounts
+
+| Rôle / Role | Utilisateur / Username | Mot de passe / Password |
+|---|---|---|
+| Super administrateur / Super administrator | `superadmin` | `SuperAdmin123!` |
+| Administrateur (Cégep Gérald-Godin) / Administrator | `admin` | `Admin123!` |
+
+Les comptes employeur, étudiant et responsable de stage ne sont pas créés automatiquement : l'administrateur les crée dans « Gestion des utilisateurs ».
+The employer, student and internship-coordinator accounts are not created automatically: the administrator creates them in "User management".
